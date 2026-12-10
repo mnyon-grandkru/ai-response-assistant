@@ -26,7 +26,7 @@ A modern Next.js application that generates tailored responses using AI powered 
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js 20+ (Tailwind 4.3 needs it)
 - npm or yarn
 - API keys for Google Gemini and/or OpenAI
 
